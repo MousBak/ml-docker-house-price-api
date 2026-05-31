@@ -1,0 +1,20 @@
+{
+  "sqft_living": 1850,
+  "lot_size_sqft": 4200,
+  "bedrooms": 3,
+  "bathrooms": 2.0,
+  "floors": 2,
+  "waterfront": false,
+  "condition": 4,
+  "grade": 8,
+  "year_built": 2004,
+  "year_renovated": null,
+  "neighborhood_type": "suburban",
+  "property_type": "single_family",
+  "heating_type": "heat_pump",
+  "distance_to_center_km": 13.5,
+  "school_rating": 8,
+  "median_income_k": 92.0,
+  "has_garage": true
+}
+
